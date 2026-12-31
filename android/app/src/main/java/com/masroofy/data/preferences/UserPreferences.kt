@@ -188,14 +188,39 @@ class UserPreferences @Inject constructor(
     }
 
     fun verifyPin(pin: String): Boolean {
+        if (PinLockoutPolicy.isLockedOut(getPinLockoutUntilMs(), System.currentTimeMillis())) {
+            return false
+        }
         val stored = prefs.getString(KEY_PIN_HASH, null) ?: return false
         val trimmed = pin.trim()
         val matched = PinSecurity.verifyPin(trimmed, stored)
-        if (matched && PinSecurity.needsUpgrade(stored)) {
-            // Silently upgrade legacy static-salt SHA-256 PIN hash to salted PBKDF2-HMAC-SHA256
-            prefs.edit().putString(KEY_PIN_HASH, PinSecurity.hashPin(trimmed)).apply()
+        if (matched) {
+            clearPinLockout()
+            if (PinSecurity.needsUpgrade(stored)) {
+                // Silently upgrade legacy static-salt SHA-256 PIN hash to salted PBKDF2-HMAC-SHA256
+                prefs.edit().putString(KEY_PIN_HASH, PinSecurity.hashPin(trimmed)).apply()
+            }
+            return true
         }
-        return matched
+        val newCount = getPinFailedAttempts() + 1
+        val editor = prefs.edit().putInt(KEY_PIN_FAILED_ATTEMPTS, newCount)
+        val durationMs = PinLockoutPolicy.lockoutDurationMsForFailure(newCount)
+        if (durationMs > 0L) {
+            editor.putLong(KEY_PIN_LOCKOUT_UNTIL_MS, System.currentTimeMillis() + durationMs)
+        }
+        editor.apply()
+        return false
+    }
+
+    fun getPinFailedAttempts(): Int = prefs.getInt(KEY_PIN_FAILED_ATTEMPTS, 0)
+
+    fun getPinLockoutUntilMs(): Long = prefs.getLong(KEY_PIN_LOCKOUT_UNTIL_MS, 0L)
+
+    fun clearPinLockout() {
+        prefs.edit()
+            .remove(KEY_PIN_FAILED_ATTEMPTS)
+            .remove(KEY_PIN_LOCKOUT_UNTIL_MS)
+            .apply()
     }
 
     fun clearAll() {
@@ -233,5 +258,7 @@ class UserPreferences @Inject constructor(
         private const val KEY_ACCOUNT_PICKER_DONE_PREFIX = "account_picker_done_"
         private const val KEY_LAST_FEEDBACK_TIMESTAMP = "last_feedback_timestamp"
         private const val KEY_APP_LANGUAGE = "app_language"
+        private const val KEY_PIN_FAILED_ATTEMPTS = "pin_failed_attempts"
+        private const val KEY_PIN_LOCKOUT_UNTIL_MS = "pin_lockout_until_ms"
     }
 }

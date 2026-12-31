@@ -34,6 +34,9 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.runtime.LaunchedEffect
+import kotlinx.coroutines.delay
+import com.masroofy.data.preferences.PinLockoutPolicy
 import com.masroofy.R
 
 @Composable
@@ -41,6 +44,8 @@ fun AppLockScreen(
     hasPin: Boolean,
     showBiometricButton: Boolean,
     errorMessage: String?,
+    lockoutUntilMs: Long,
+    failedAttempts: Int,
     onVerifyPin: (String) -> Boolean,
     onRequestBiometric: () -> Unit,
     onUnlocked: () -> Unit,
@@ -48,8 +53,25 @@ fun AppLockScreen(
     val context = LocalContext.current
     var pinInput by remember { mutableStateOf("") }
     var localError by remember { mutableStateOf<String?>(null) }
+    var lockoutUntil by remember { mutableStateOf(lockoutUntilMs) }
+    var failedCount by remember { mutableStateOf(failedAttempts) }
+    var lockoutSecondsLeft by remember {
+        mutableStateOf(PinLockoutPolicy.remainingLockoutSeconds(lockoutUntilMs, System.currentTimeMillis()))
+    }
 
-    val displayedError = localError ?: errorMessage
+    LaunchedEffect(lockoutUntil) {
+        while (true) {
+            lockoutSecondsLeft = PinLockoutPolicy.remainingLockoutSeconds(lockoutUntil, System.currentTimeMillis())
+            if (lockoutSecondsLeft <= 0L) {
+                localError = null
+                break
+            }
+            delay(1000L)
+        }
+    }
+
+    val isLockedOut = lockoutSecondsLeft > 0L
+    val displayedError = if (isLockedOut) null else (localError ?: errorMessage)
 
     Scaffold { padding ->
         Column(
@@ -99,10 +121,20 @@ fun AppLockScreen(
                         imeAction = ImeAction.Done
                     ),
                     singleLine = true,
+                    enabled = !isLockedOut,
                     isError = displayedError != null,
                     supportingText = displayedError?.let { msg -> { Text(msg) } },
                     modifier = Modifier.fillMaxWidth()
                 )
+                if (isLockedOut) {
+                    Spacer(modifier = Modifier.height(8.dp))
+                    Text(
+                        text = context.getString(R.string.pin_lockout_too_many_attempts, lockoutSecondsLeft.toInt()),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.error,
+                        textAlign = TextAlign.Center
+                    )
+                }
                 Spacer(modifier = Modifier.height(12.dp))
                 Button(
                     onClick = {
@@ -110,11 +142,21 @@ fun AppLockScreen(
                             localError = null
                             onUnlocked()
                         } else {
-                            localError = context.getString(R.string.lock_wrong_pin)
                             pinInput = ""
+                            failedCount++
+                            val durationMs = PinLockoutPolicy.lockoutDurationMsForFailure(failedCount)
+                            if (durationMs > 0L) {
+                                lockoutUntil = System.currentTimeMillis() + durationMs
+                            }
+                            val remaining = PinLockoutPolicy.MAX_PIN_ATTEMPTS - failedCount
+                            localError = if (remaining > 0) {
+                                context.getString(R.string.pin_lockout_remaining_attempts, remaining)
+                            } else {
+                                context.getString(R.string.lock_wrong_pin)
+                            }
                         }
                     },
-                    enabled = pinInput.isNotEmpty(),
+                    enabled = pinInput.isNotEmpty() && !isLockedOut,
                     modifier = Modifier.fillMaxWidth().height(52.dp)
                 ) {
                     Text(stringResource(R.string.lock_unlock), fontWeight = FontWeight.SemiBold)

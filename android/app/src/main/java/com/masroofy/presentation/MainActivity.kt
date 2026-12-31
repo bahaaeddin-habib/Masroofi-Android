@@ -117,6 +117,8 @@ class MainActivity : ComponentActivity() {
                         hasPin = hasPin,
                         showBiometricButton = biometricReady,
                         errorMessage = lockError,
+                        lockoutUntilMs = userPreferences.getPinLockoutUntilMs(),
+                        failedAttempts = userPreferences.getPinFailedAttempts(),
                         onVerifyPin = { pin -> userPreferences.verifyPin(pin) },
                         onRequestBiometric = { promptBiometric() },
                         onUnlocked = {

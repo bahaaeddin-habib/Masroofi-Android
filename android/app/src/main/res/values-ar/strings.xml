@@ -56,6 +56,10 @@
     <string name="lock_wrong_pin">كود PIN غير صحيح</string>
     <string name="lock_unlock">فتح التطبيق</string>
     <string name="lock_biometric_btn">الفتح بالبصمة / قفل الجهاز</string>
+    <string name="pin_lockout_too_many_attempts">محاولات فاشلة كثيرة. حاول مرة أخرى خلال %1$d ثانية.</string>
+    <string name="pin_lockout_try_again">يمكنك المحاولة الآن</string>
+    <string name="pin_lockout_remaining_attempts">متبقٍ %1$d محاولة قبل القفل</string>
+    <string name="pin_lockout_locked_until">الكود مقفل حتى %1$s</string>
     <string name="biometric_prompt_title">فتح مصروفي</string>
     <string name="biometric_prompt_subtitle">تحقق من هويتك للوصول إلى بياناتك المالية</string>
     <string name="biometric_cancelled">تم إلغاء التحقق بالبصمة</string>
