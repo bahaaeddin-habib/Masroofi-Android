@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Masroofi</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="privacy_policy_asset_filename">سياسة الخصوصية — مصروفي _ Privacy Policy — Masroofi.html</string>
+    <string name="nav_transactions">History</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_more">More</string>
+
+    <!-- Common -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_back">Back</string>
+    <string name="action_add">Add</string>
+    <string name="action_open">Open</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_yes">Yes</string>
+    <string name="action_no">No</string>
+    <string name="action_all">All</string>
+    <string name="expense">Expense</string>
+    <string name="income">Income</string>
+    <string name="transfer">Transfer</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_description">Description</string>
+    <string name="label_notes">Notes</string>
+    <string name="label_optional_notes">Optional notes</string>
+    <string name="label_date_format">Date (YYYY-MM-DD)</string>
+    <string name="error_positive_amount">Enter a valid amount greater than zero</string>
+    <string name="error_non_negative_amount">Enter zero or a positive number</string>
+    <string name="error_date_format">Use format YYYY-MM-DD (e.g. 2026-12-28)</string>
+    <string name="error_no_accounts">No accounts available</string>
+    <string name="error_no_categories">No categories available</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="splash_tagline">Smart control over your daily income &amp; expenses</string>
+    <string name="splash_start">Get Started</string>
+    <string name="onboarding_title">Welcome to Masroofi</string>
+    <string name="onboarding_subtitle">Everything you need to manage your money clearly</string>
+    <string name="onboarding_feat1_title">One-Tap Quick Logging</string>
+    <string name="onboarding_feat1_desc">Add expenses and income in seconds with payment method &amp; category</string>
+    <string name="onboarding_feat2_title">Clear Accounts &amp; Budgets</string>
+    <string name="onboarding_feat2_desc">Track cash, banks, and e-wallets across multiple currencies</string>
+    <string name="onboarding_feat3_title">Smart Analytics &amp; Insights</string>
+    <string name="onboarding_feat3_desc">See where your money goes and plan your financial goals</string>
+
+    <!-- App Lock -->
+    <string name="lock_title">Masroofi is Locked</string>
+    <string name="lock_subtitle_pin">Enter your PIN or use biometrics to continue</string>
+    <string name="lock_subtitle_bio">Use biometrics or device lock to continue</string>
+    <string name="lock_pin_label">PIN Code</string>
+    <string name="lock_wrong_pin">Incorrect PIN code</string>
+    <string name="lock_unlock">Unlock App</string>
+    <string name="lock_biometric_btn">Unlock with Biometrics / Device Lock</string>
+    <string name="biometric_prompt_title">Unlock Masroofi</string>
+    <string name="biometric_prompt_subtitle">Verify your identity to access your financial data</string>
+    <string name="biometric_cancelled">Biometric verification cancelled</string>
+    <string name="biometric_failed">Could not verify identity, please try again</string>
+    <string name="biometric_error_default">Unable to use biometrics</string>
+    <string name="biometric_unavailable">Biometric authentication is currently unavailable</string>
+
+    <!-- Profile Setup -->
+    <string name="profile_title_confirm">Confirm Display Name</string>
+    <string name="profile_title_setup">Set Up Your Profile</string>
+    <string name="profile_subtitle_confirm">Keep your Google account name or customize it as you like</string>
+    <string name="profile_subtitle_setup">Sign in with Google to continue — just one quick step</string>
+    <string name="profile_email_readonly">Email (Read-Only)</string>
+    <string name="label_readonly">Read-Only</string>
+    <string name="profile_display_name">Display Name</string>
+    <string name="profile_name_placeholder">e.g. Mohammad</string>
+    <string name="profile_default_currency">Default Currency</string>
+    <string name="profile_local_warning_title">Your data is local only right now</string>
+    <string name="local_cloud_warning">Note: Your data will not sync to the cloud without a Google account. Signing in with Google lets you back up and restore data across any device.</string>
+    <string name="google_connecting">Connecting to Google…</string>
+    <string name="google_continue">Continue with Google</string>
+    <string name="google_signin_btn">Sign in with Google</string>
+    <string name="google_link_btn">Link Google Account</string>
+    <string name="profile_enter_continue">Enter / Continue</string>
+    <string name="profile_save_start">Save &amp; Start</string>
+    <string name="google_restore_error">Could not restore data via Google</string>
+
+    <!-- Account Picker -->
+    <string name="picker_headline">Which accounts do you use?</string>
+    <string name="picker_subtitle">Pick your current accounts to set them up right away — you can always add or edit accounts later.</string>
+    <string name="picker_sub_bank">Bank Account (Checking or Savings)</string>
+    <string name="picker_sub_wallet">E-Wallet</string>
+    <string name="picker_sub_cash">Cash / Daily Spending</string>
+    <string name="picker_subtype_label">Account Type:</string>
+    <string name="picker_selected">Selected</string>
+    <string name="picker_saving">Adding accounts…</string>
+    <string name="picker_add_selected">Add Selected Accounts</string>
+    <string name="picker_add_selected_count">Add Selected Accounts (%1$d)</string>
+    <string name="picker_skip">Skip for Now</string>
+
+    <!-- Dashboard & Wallet Stack -->
+    <string name="dashboard_greeting_name">Hello, %1$s 👋</string>
+    <string name="dashboard_greeting_default">Welcome to Masroofi 👋</string>
+    <string name="dashboard_insights_cd">Smart Insights</string>
+    <string name="dashboard_quick_add_cd">Quick Add Transaction</string>
+    <string name="dashboard_total_income">Total Income</string>
+    <string name="dashboard_total_expenses">Total Expenses</string>
+    <string name="dashboard_budget_summary">Budget Summary</string>
+    <string name="dashboard_budget_manage">Manage</string>
+    <string name="dashboard_recent_transactions">Recent Transactions</string>
+    <string name="dashboard_see_all">See All</string>
+    <string name="dashboard_total_balance">Total Balance</string>
+    <string name="dashboard_accounts_count">%1$d Accounts</string>
+    <string name="dashboard_net_flow_prefix">Net Flow:</string>
+    <string name="dashboard_swipe_hint">Swipe to switch ↕</string>
+    <string name="dashboard_empty_title">No transactions yet</string>
+    <string name="dashboard_empty_desc">Record your first expense or income in one tap to track your balance and budget</string>
+    <string name="dashboard_add_first">Add First Transaction</string>
+    <string name="snackbar_tx_deleted">Transaction deleted and balance updated</string>
+    <string name="snackbar_tx_updated">Transaction updated and balance updated</string>
+    <string name="snackbar_tx_saved">Saved %1$s (%2$s) and updated balance ✓</string>
+    <string name="hide_balances_cd">Hide Balances</string>
+    <string name="show_balances_cd">Show Balances</string>
+
+    <!-- Quick Add Bottom Sheet -->
+    <string name="quick_add_income_title">Quick Add Income</string>
+    <string name="quick_add_expense_title">Quick Add Expense</string>
+    <string name="quick_add_income_hint">Income source / note</string>
+    <string name="quick_add_expense_hint">What did you spend on? / note</string>
+    <string name="quick_add_voice_btn">Voice Quick Add</string>
+    <string name="quick_add_voice_prompt">Say e.g.: spent 25 shekels lunch cash</string>
+    <string name="quick_add_voice_empty">No speech detected. Please try again.</string>
+    <string name="quick_add_voice_no_amount">Text captured, but no clear amount found. Enter amount manually.</string>
+    <string name="quick_add_voice_filled">Fields filled from voice — review and tap Save ✓</string>
+    <string name="quick_add_voice_unavailable">Speech recognition is not available on this device.</string>
+    <string name="quick_add_voice_mic_error">Could not start microphone right now. Please try again.</string>
+    <string name="quick_add_payment_method">Payment Method / Account</string>
+    <string name="quick_add_category">Category</string>
+    <string name="quick_add_save_btn">Done / Save</string>
+
+    <!-- Accounts & Add Account -->
+    <string name="accounts_title">Accounts</string>
+    <string name="accounts_new">New Account</string>
+    <string name="accounts_active">Active Accounts</string>
+    <string name="accounts_archived">Archived Accounts</string>
+    <string name="accounts_empty_title">No Accounts</string>
+    <string name="accounts_empty_desc">Add your first account to start tracking your money</string>
+    <string name="accounts_add_action">Add Account</string>
+    <string name="accounts_archived_badge">Archived</string>
+    <string name="accounts_opening_balance">Opening Balance</string>
+    <string name="accounts_opening_balance_desc">Your real existing balance in this account — not counted as income or salary</string>
+    <string name="accounts_current_balance_label">Current Balance (%1$s)</string>
+    <string name="accounts_delete_title">Confirm Account Deletion</string>
+    <string name="accounts_delete_msg">Are you sure you want to delete «%1$s»? Recorded transactions remain, but this account will no longer appear in your list.</string>
+    <string name="accounts_delete_cd">Delete Account</string>
+
+    <string name="add_account_title">Add New Account</string>
+    <string name="add_account_quick_pick">Quick Pick (Optional)</string>
+    <string name="add_account_name_label">Account Name</string>
+    <string name="add_account_name_placeholder">e.g. Jawwal Pay+</string>
+    <string name="add_account_type_label">Account Type</string>
+    <string name="add_account_bank_subtype">Bank Account Type</string>
+    <string name="add_account_currency">Currency</string>
+    <string name="add_account_color">Account Color</string>
+    <string name="add_account_opening_optional">Opening Balance (Optional)</string>
+    <string name="add_account_create_btn">Create Account</string>
+    <string name="account_type_cash">Cash</string>
+    <string name="account_type_bank">Bank</string>
+    <string name="account_type_digital">E-Wallet</string>
+    <string name="account_type_savings">Savings</string>
+    <string name="account_type_other">Other</string>
+    <string name="subtype_checking">Checking</string>
+    <string name="subtype_savings">Savings</string>
+    <string name="bank_bop">Bank of Palestine</string>
+    <string name="bank_aib">Arab Islamic Bank</string>
+    <string name="bank_pib">Palestine Islamic Bank</string>
+    <string name="wallet_palpay">PalPay</string>
+    <string name="wallet_palpay_full">PalPay - Mahfazati</string>
+    <string name="wallet_jawwalpay">Jawwal Pay+</string>
+    <string name="color_emerald">Emerald</string>
+    <string name="color_jawwal_green">Jawwal Green</string>
+    <string name="color_maroon">Maroon</string>
+    <string name="color_aib_purple">AIB Purple</string>
+    <string name="color_pib_navy">PIB Navy</string>
+    <string name="color_purple">Purple</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_green">Green</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_pink">Pink</string>
+
+    <!-- Transactions History & Edit Dialog -->
+    <string name="transactions_title">Transactions</string>
+    <string name="transactions_filter_all">All</string>
+    <string name="transactions_filter_expense">Expenses</string>
+    <string name="transactions_filter_income">Income</string>
+    <string name="transactions_filter_transfer">Transfers</string>
+    <string name="transactions_empty_title">No Transactions</string>
+    <string name="transactions_empty_desc">No transactions match the current filter. Add a new transaction to get started.</string>
+    <string name="transactions_add_action">Add Transaction</string>
+    <string name="transactions_add_new_btn">Add New Transaction</string>
+    <string name="edit_tx_title">Edit Transaction (%1$s)</string>
+
+    <!-- Add Expense / Add Income / Transfer -->
+    <string name="add_expense_title">Add New Expense</string>
+    <string name="add_expense_desc_placeholder">Transaction description</string>
+    <string name="add_expense_choose_account">Select Payment Method</string>
+    <string name="add_expense_choose_category">Select Category</string>
+    <string name="add_expense_recurring">Recurring Transaction</string>
+    <string name="add_expense_save">Save Expense</string>
+
+    <string name="add_income_title">Add New Income</string>
+    <string name="add_income_source">Income Source</string>
+    <string name="add_income_source_placeholder">e.g. Salary</string>
+    <string name="add_income_choose_account">Select Account</string>
+    <string name="add_income_save">Save Income</string>
+
+    <string name="transfer_title">Transfer Money</string>
+    <string name="transfer_from">From Account</string>
+    <string name="transfer_to">To Account</string>
+    <string name="transfer_need_two">You need at least two accounts to transfer money</string>
+    <string name="transfer_credit_preview">%1$s will be credited to %2$s</string>
+    <string name="transfer_desc_optional">Description (Optional)</string>
+    <string name="transfer_submit">Complete Transfer</string>
+    <string name="transfer_default_desc">Transfer from %1$s to %2$s</string>
+
+    <!-- Budgets / Goals / Recurring / Categories -->
+    <string name="budgets_title">Budgets</string>
+    <string name="budgets_add_cd">Add Budget</string>
+    <string name="budgets_new_title">Add New Budget</string>
+    <string name="budgets_name_label">Budget Name</string>
+    <string name="budgets_amount_label">Amount (%1$s)</string>
+    <string name="budgets_period_month">Monthly</string>
+    <string name="budgets_period_week">Weekly</string>
+    <string name="budgets_category_optional">Category (Optional — All if left empty)</string>
+    <string name="budgets_save">Save Budget</string>
+    <string name="budgets_empty_title">No Budgets</string>
+    <string name="budgets_empty_desc">Create a monthly budget to stay in control of your spending</string>
+    <string name="budgets_category_prefix">Category: %1$s</string>
+    <string name="budgets_delete_cd">Delete Budget</string>
+    <string name="budgets_spent_prefix">Spent: %1$s</string>
+    <string name="budgets_limit_prefix">Budget: %1$s</string>
+
+    <string name="goals_title">Savings Goals</string>
+    <string name="goals_add_cd">Add Goal</string>
+    <string name="goals_new_title">New Goal</string>
+    <string name="goals_name_label">Goal Name</string>
+    <string name="goals_save">Save Goal</string>
+    <string name="goals_empty_title">No Goals</string>
+    <string name="goals_empty_desc">Create a savings goal and track your progress toward it</string>
+    <string name="goals_contribute_title">Add Savings: %1$s</string>
+    <string name="goals_deposit_btn">+ Deposit</string>
+    <string name="goals_delete_cd">Delete Goal</string>
+    <string name="goals_saved_prefix">Saved: %1$s</string>
+    <string name="goals_target_prefix">Target: %1$s</string>
+    <string name="goals_due_prefix">Due: %1$s</string>
+
+    <string name="recurring_title">Recurring Payments</string>
+    <string name="recurring_add_cd">Add Recurring Payment</string>
+    <string name="recurring_new_title">Add New Commitment</string>
+    <string name="recurring_name_label">Commitment Name</string>
+    <string name="recurring_save">Save Commitment</string>
+    <string name="recurring_empty_title">No Recurring Payments</string>
+    <string name="recurring_empty_desc">Add recurring commitments such as rent and subscriptions here</string>
+    <string name="recurring_due_now">Due Now</string>
+    <string name="recurring_upcoming">Upcoming Commitments</string>
+    <string name="recurring_freq_daily">Daily</string>
+    <string name="recurring_freq_weekly">Weekly</string>
+    <string name="recurring_freq_monthly">Monthly</string>
+    <string name="recurring_freq_yearly">Yearly</string>
+    <string name="recurring_delete_cd">Delete Commitment</string>
+    <string name="recurring_amount_prefix">Amount: %1$s</string>
+    <string name="recurring_next_due">Next Due: %1$s</string>
+
+    <string name="categories_title">Categories</string>
+    <string name="categories_add_cd">Add Category</string>
+    <string name="categories_empty_title">No Categories</string>
+    <string name="categories_empty_desc">Add a custom category or wait for default categories to load</string>
+    <string name="categories_custom_section">Custom Categories</string>
+    <string name="categories_custom_empty">No custom categories yet</string>
+    <string name="categories_system_section">System Categories</string>
+    <string name="categories_system_empty">No system categories</string>
+    <string name="categories_new_title">New Custom Category</string>
+    <string name="categories_name_label">Category Name</string>
+    <string name="categories_delete_cd">Delete Category</string>
+
+    <!-- Reports & Smart Insights -->
+    <string name="reports_title">Reports &amp; Analytics</string>
+    <string name="reports_export_pdf">Export PDF</string>
+    <string name="reports_period_week">This Week</string>
+    <string name="reports_period_month">This Month</string>
+    <string name="reports_period_3months">Last 3 Months</string>
+    <string name="reports_period_all">All Time</string>
+    <string name="reports_net_savings">Net Savings • %1$s</string>
+    <string name="reports_savings_rate">Savings Rate</string>
+    <string name="reports_by_category">Expenses by Category</string>
+    <string name="reports_no_expenses_period">No expenses recorded in this period.</string>
+    <string name="reports_income_vs_expense">Income vs Expenses</string>
+    <string name="reports_top_category_insight">Top Category: %1$s (%2$d%%)</string>
+    <string name="reports_savings_rate_insight">Savings Rate: %1$d%%</string>
+    <string name="reports_by_account">Expenses by Account</string>
+    <string name="reports_empty_title">No data for %1$s</string>
+    <string name="reports_empty_desc">Try choosing a longer time range or add expenses and income to view charts.</string>
+    <string name="reports_pdf_saved_app">Report saved to app files (public storage unavailable)</string>
+    <string name="reports_pdf_saved_downloads">Report saved to Downloads folder</string>
+    <string name="reports_pdf_open_error">Could not open PDF file</string>
+    <string name="reports_pdf_create_error">Could not generate report</string>
+    <string name="reports_category_fallback">Category #%1$d</string>
+    <string name="reports_account_fallback">Account #%1$d</string>
+    <string name="reports_default_user">Masroofi User</string>
+
+    <string name="insights_title">Smart Insights</string>
+    <string name="insights_health_title">Financial Health Score</string>
+    <string name="insights_out_of_100">out of 100</string>
+    <string name="insights_status_waiting">Waiting for data</string>
+    <string name="insights_status_excellent">Excellent</string>
+    <string name="insights_status_very_good">Very Good</string>
+    <string name="insights_status_balanced">Balanced</string>
+    <string name="insights_status_attention">Needs Attention</string>
+    <string name="insights_health_desc_waiting">Add your first transactions and we will calculate your financial health score automatically.</string>
+    <string name="insights_health_desc_excellent">Outstanding financial discipline! Keep up the momentum.</string>
+    <string name="insights_health_desc_very_good">Very good financial performance with a little room to improve.</string>
+    <string name="insights_health_desc_balanced">Your budget is balanced — keep an eye on non-essential spending.</string>
+    <string name="insights_health_desc_attention">Heads up: expenses are high relative to income. Review your budget and trim small leaks.</string>
+    <string name="insights_section_title">Data-Driven Insights &amp; Tips</string>
+    <string name="insights_top_category">Top Spending Category</string>
+    <string name="insights_top_category_sub">%1$d%% of expenses — %2$s</string>
+    <string name="insights_daily_avg">Daily Average Spend</string>
+    <string name="insights_projected_month">Month-end projection: %1$s</string>
+    <string name="insights_top_day">Highest Spending Day</string>
+    <string name="insights_budget_alert">Budget Alert — %1$s</string>
+    <string name="insights_budget_of">%1$s of %2$s</string>
+    <string name="insights_budget_exceeded">%1$d%% — Over budget!</string>
+    <string name="insights_budget_used">%1$d%% of budget used</string>
+    <string name="insights_savings_rate">Savings Rate</string>
+    <string name="insights_tip_negative">Alert: your expenses exceed your income — review your budget and cut non-essentials.</string>
+    <string name="insights_tip_low">Tip: aim to save at least 15–20%% of your income to reach your goals.</string>
+    <string name="insights_tip_mid">Good! Gradually raise your savings rate toward 30%% to hit your targets.</string>
+    <string name="insights_tip_high">Great! You save over 30%% of your income — keep it up.</string>
+    <string name="insights_trend_title">Spending Trend</string>
+    <string name="insights_7_days">7 Days</string>
+    <string name="insights_30_days">30 Days</string>
+    <string name="insights_trend_empty">No expenses in this period yet.</string>
+    <string name="insights_highest_day">Highest day: %1$s</string>
+    <string name="insights_category_breakdown">Expense Breakdown</string>
+    <string name="insights_top_5">Top 5 Categories</string>
+    <string name="insights_category_empty">No categorized expenses yet — add an expense to see its share here.</string>
+    <string name="insights_goals_title">Savings Goals</string>
+    <string name="insights_goals_empty_title">No savings goals yet</string>
+    <string name="insights_goals_empty_desc">Create your first goal and track your progress with animated rings.</string>
+    <string name="insights_goal_remaining">Remaining: %1$s</string>
+    <string name="insights_welcome_title">Welcome! Get Smart Financial Insights</string>
+    <string name="insights_welcome_desc">Add your first transaction or savings goal and we will immediately analyze your spending habits.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">More &amp; Settings</string>
+    <string name="settings_welcome_user">Welcome, %1$s</string>
+    <string name="settings_welcome_default">Welcome</string>
+    <string name="settings_edit_name">Edit Name</string>
+    <string name="settings_cloud_title">Google Account &amp; Cloud Sync</string>
+    <string name="settings_cloud_save_title">Back up your data to the cloud</string>
+    <string name="settings_cloud_save_desc">Link a Google account to save and restore your data on any device</string>
+    <string name="settings_cloud_linked_fallback">Google Account Linked</string>
+    <string name="settings_cloud_linked_success">Account linked successfully ✓</string>
+    <string name="settings_cloud_signin_error">Could not sign in</string>
+    <string name="settings_sync_syncing">Syncing now…</string>
+    <string name="settings_sync_last">Last sync: %1$s</string>
+    <string name="settings_sync_error">Sync failed: %1$s</string>
+    <string name="settings_sync_never">Not synced yet</string>
+    <string name="settings_sync_now">Sync Now</string>
+    <string name="settings_sync_in_progress">Syncing…</string>
+    <string name="settings_sync_success">Synced successfully ✓</string>
+    <string name="settings_sync_failed">Sync failed</string>
+    <string name="settings_sign_out">Sign Out</string>
+    <string name="settings_local_note">Your data is stored locally on your device and works offline anytime.</string>
+    <string name="settings_language_title">Language / اللغة</string>
+    <string name="settings_language_ar">العربية</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_sections">Sections &amp; Features</string>
+    <string name="settings_add_expense">Add Expense</string>
+    <string name="settings_add_income">Add Income</string>
+    <string name="settings_transfer">Transfer Between Accounts</string>
+    <string name="settings_budgets">Budgets</string>
+    <string name="settings_goals">Savings Goals</string>
+    <string name="settings_recurring">Recurring Payments</string>
+    <string name="settings_categories">Categories</string>
+    <string name="settings_insights">Smart Insights</string>
+    <string name="settings_feedback">Send Feedback or Suggestion</string>
+    <string name="settings_home_currency">Default Currency</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_biometric_title">Enable Biometric Lock</string>
+    <string name="settings_biometric_desc">Requires fingerprint or device lock when opening the app or returning from background</string>
+    <string name="settings_pin_update">Update PIN Code (Saved)</string>
+    <string name="settings_pin_set">Set PIN Code</string>
+    <string name="settings_pin_show">Show</string>
+    <string name="settings_pin_hide">Hide</string>
+    <string name="settings_pin_remove">Remove PIN</string>
+    <string name="settings_pin_save">Save PIN</string>
+    <string name="settings_pin_removed_msg">PIN code removed</string>
+    <string name="settings_pin_saved_msg">PIN code saved encrypted (PBKDF2-HMAC-SHA256)</string>
+    <string name="settings_local_data">Local Data</string>
+    <string name="settings_reset_local">Reset Local Data</string>
+    <string name="settings_reset_title">Confirm Data Reset</string>
+    <string name="settings_reset_msg">All locally stored accounts, transactions, budgets, and goals will be permanently deleted. Are you sure?</string>
+    <string name="settings_reset_confirm">Delete All</string>
+    <string name="settings_privacy_title">Privacy &amp; Balance Masking</string>
+    <string name="settings_privacy_toggle_title">Hide Balances (•••••)</string>
+    <string name="settings_privacy_toggle_desc">When enabled, all sensitive balances and amounts inside the app and widget are masked as •••••</string>
+    <string name="settings_bank_detect_title">Bank &amp; PalPay Notification Reader</string>
+    <string name="settings_bank_detect_item_title">Detect Bank of Palestine &amp; PalPay Alerts</string>
+    <string name="settings_bank_detect_item_desc">100% local &amp; optional: never uploads notifications to Firebase or writes to Logs; OTP and verification codes are automatically ignored.</string>
+    <string name="settings_bank_status_granted">✓ Enabled &amp; notification access granted (runs locally)</string>
+    <string name="settings_bank_status_missing">⚠ Access not granted yet — open Notification Access settings to enable Masroofi</string>
+    <string name="settings_bank_status_disabled">Disabled (no notifications are read)</string>
+    <string name="settings_bank_open_access">Open Notification Access Settings</string>
+    <string name="settings_post_notif_warning">⚠ Notification permission is denied — enable it so the «Add to Masroofi» confirmation alert can appear.</string>
+    <string name="settings_post_notif_btn">Allow Notification Permission</string>
+    <string name="settings_edit_name_title">Edit Display Name</string>
+    <string name="settings_name_label">Name</string>
+    <string name="settings_email_readonly_prefix">Email (Read-Only): %1$s</string>
+    <string name="settings_name_updated">Display name updated to «%1$s» ✓</string>
+
+    <!-- Feedback -->
+    <string name="feedback_title">Send Feedback or Suggestion</string>
+    <string name="feedback_subtitle">Thank you for helping improve Masroofi! Share any issue or feature idea you would like to see.</string>
+    <string name="feedback_signin_prompt">Please sign in with Google in Settings first to submit feedback.</string>
+    <string name="feedback_category_label">Feedback Category</string>
+    <string name="feedback_cat_bug">Bug Report</string>
+    <string name="feedback_cat_feature">Feature Request</string>
+    <string name="feedback_cat_ui">Design &amp; UX</string>
+    <string name="feedback_cat_other">Other</string>
+    <string name="feedback_rating_label">Rate Masroofi — Optional</string>
+    <string name="feedback_message_label">Write your feedback or suggestion here</string>
+    <string name="feedback_message_placeholder">e.g. I would love a daily reminder to log expenses…</string>
+    <string name="feedback_min_chars">Minimum %1$d characters</string>
+    <string name="feedback_include_email">Include my email address if you would like to reply</string>
+    <string name="feedback_privacy_note">No financial data or transactions will be attached</string>
+    <string name="feedback_sending">Sending…</string>
+    <string name="feedback_submit">Submit Feedback</string>
+    <string name="feedback_success_title">Thank you! Your feedback has been received ✓</string>
+    <string name="feedback_success_subtitle">Your input helps us make Masroofi better every day.</string>
+    <string name="feedback_error_default">Could not send feedback, please try again.</string>
+    <string name="nav_privacy_policy">Privacy Policy</string>
+
+    <!-- Widget & Bank Notification -->
+    <string name="widget_label">Total Balance • Masroofi</string>
+    <string name="widget_quick_add">+ Expense</string>
+    <string name="widget_empty">No transactions yet</string>
+    <string name="widget_net_flow_masked">Net Flow: •••••</string>
+    <string name="notif_channel_name">Bank &amp; Wallet Detection</string>
+    <string name="notif_channel_desc">Local confirmation alerts before adding Bank of Palestine and PalPay transactions</string>
+    <string name="notif_title_format">%1$s from %2$s</string>
+    <string name="notif_body_format">Detected %1$s — tap to review and add to Masroofi</string>
+    <string name="notif_action_add">Add to Masroofi</string>
+
+    <!-- Account Brand Labels -->
+    <string name="account_type_bank_account">Bank Account</string>
+    <string name="account_type_generic">Account</string>
+
+    <!-- Notification Disclosure -->
+    <string name="settings_notif_disclosure_title">Notification Access Disclosure</string>
+    <string name="settings_notif_disclosure_body">Masroofi requests Notification Access solely to detect optional Bank of Palestine &amp; PalPay transaction alerts to pre-fill expenses.</string>
+    <string name="settings_notif_disclosure_privacy">• 100% local on-device — no raw notifications or OTP codes are ever stored or uploaded.</string>
+    <string name="settings_notif_disclosure_confirm">Agree &amp; Continue</string>
+    <string name="settings_notif_disclosure_cancel">Cancel</string>
+
+    <!-- Error Fallbacks -->
+    <string name="err_tx_save">Failed to save transaction</string>
+    <string name="err_tx_delete">Failed to delete transaction</string>
+    <string name="err_tx_edit">Failed to edit transaction</string>
+    <string name="err_acc_add">Failed to add account</string>
+    <string name="err_acc_update">Failed to update account</string>
+    <string name="err_acc_delete">Failed to delete account</string>
+    <string name="err_acc_opening_balance">Failed to update opening balance</string>
+    <string name="err_cat_add">Failed to add category</string>
+    <string name="err_cat_update">Failed to update category</string>
+    <string name="err_cat_delete">Failed to delete category</string>
+    <string name="err_budget_add">Failed to add budget</string>
+    <string name="err_budget_update">Failed to update budget</string>
+    <string name="err_budget_delete">Failed to delete budget</string>
+    <string name="err_goal_add">Failed to add goal</string>
+    <string name="err_goal_update">Failed to update goal</string>
+    <string name="err_goal_delete">Failed to delete goal</string>
+    <string name="err_commitment_add">Failed to add commitment</string>
+    <string name="err_commitment_delete">Failed to delete commitment</string>
+    <string name="err_selected_accounts_save">Failed to save selected accounts</string>
+    <string name="err_exchange_rate_save">Failed to save exchange rate</string>
+    <string name="err_reset_data">Failed to reset data</string>
+    <string name="sync_error_upload">Failed to upload data to the cloud. Check your connection and try again later.</string>
+    <string name="sync_error_download">Failed to download data from the cloud. Check your connection and try again later.</string>
+</resources>

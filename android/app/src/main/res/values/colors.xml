@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="masrofy_primary">#FF101D35</color>
+    <color name="masrofy_background">#FFF5F7FA</color>
+    <color name="masrofy_surface">#FFFFFFFF</color>
+    <color name="masrofy_splash">#FF101D35</color>
+    <color name="ic_launcher_background">#FF001A32</color>
+    <color name="emerald">#10B981</color>
+</resources>

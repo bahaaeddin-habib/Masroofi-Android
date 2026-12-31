@@ -1,0 +1,38 @@
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/DashboardScreen.kt:270:72 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:4:40 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:51:33 Unresolved reference: animateContentSize
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:124:41 Type mismatch: inferred type is Map.Entry<String, Double>? but Pair<String, Double>? was expected
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:125:9 Type mismatch: inferred type is Map.Entry<String, Double>? but Pair<String, Double>? was expected
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:141:31 Type mismatch: inferred type is Double? but Float? was expected
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:142:9 Type mismatch: inferred type is Double? but Float? was expected
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:147:20 None of the following functions can be called with the arguments supplied: 
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:236:13 This material API is experimental and is likely to change or to be removed in the future.
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:275:21 Cannot find a parameter with this name: animation
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:275:33 Not enough information to infer type variable T
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:292:97 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:295:33 Cannot find a parameter with this name: animation
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:295:45 Not enough information to infer type variable T
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:295:109 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:357:63 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:471:9 Cannot find a parameter with this name: oval
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:484:9 Cannot find a parameter with this name: oval
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:590:18 Unresolved reference: animateContentSize
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:715:13 Cannot find a parameter with this name: start
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:716:13 Cannot find a parameter with this name: end
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:744:18 Unresolved reference: animateContentSize
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:799:85 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:876:61 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:878:13 Cannot find a parameter with this name: animation
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:878:25 Not enough information to infer type variable T
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:878:62 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:957:101 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:960:37 Cannot find a parameter with this name: animation
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:960:49 Not enough information to infer type variable T
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:960:113 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:993:63 Unresolved reference: FastOutSlowIn
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:1024:29 Cannot find a parameter with this name: oval
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:1026:25 Cannot find a parameter with this name: oval
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:1074:13 Cannot find a parameter with this name: animation
+e: file:///C:/Projcets/Masrofy/android/app/src/main/java/com/masroofy/presentation/screens/SmartInsightsScreen.kt:1074:25 Not enough information to infer type variable T
+> Task :app:compileDebugKotlin FAILED
+BUILD FAILED in 29s

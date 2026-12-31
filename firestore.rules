@@ -1,0 +1,176 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function isStr(val, maxLen) {
+      return val is string && val.size() <= maxLen;
+    }
+
+    function isOptStr(val, maxLen) {
+      return val == null || (val is string && val.size() <= maxLen);
+    }
+
+    function isNum(val) {
+      return val is int || val is float;
+    }
+
+    function isOptInt(val) {
+      return val == null || val is int;
+    }
+
+    function isNonNegNum(val) {
+      return isNum(val) && val >= 0;
+    }
+
+    // Strictly isolate every user to their own subtree under users/{uid}
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['display_name', 'default_currency', 'last_synced_at'])
+        && isOptStr(request.resource.data.display_name, 120)
+        && isOptStr(request.resource.data.default_currency, 10)
+        && isNonNegNum(request.resource.data.last_synced_at);
+      allow delete: if isOwner(uid);
+
+      match /accounts/{accountId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.id is int
+          && isStr(request.resource.data.name, 120)
+          && isStr(request.resource.data.type, 40)
+          && isOptStr(request.resource.data.subtype, 40)
+          && isNum(request.resource.data.balance)
+          && isNum(request.resource.data.initial_balance)
+          && isStr(request.resource.data.currency, 10)
+          && isStr(request.resource.data.color, 20)
+          && isStr(request.resource.data.icon, 60)
+          && request.resource.data.is_hidden is bool
+          && request.resource.data.is_archived is bool
+          && isStr(request.resource.data.created_at, 64)
+          && isStr(request.resource.data.updated_at, 64);
+      }
+
+      match /transactions/{transactionId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.id is int
+          && request.resource.data.type in ['expense', 'income', 'transfer']
+          && isNonNegNum(request.resource.data.amount)
+          && isOptStr(request.resource.data.description, 300)
+          && isOptStr(request.resource.data.notes, 1000)
+          && isStr(request.resource.data.date, 32)
+          && isOptStr(request.resource.data.receipt_path, 500)
+          && request.resource.data.is_recurring is bool
+          && isOptInt(request.resource.data.recurring_id)
+          && request.resource.data.account_id is int
+          && isOptInt(request.resource.data.to_account_id)
+          && request.resource.data.category_id is int
+          && isOptStr(request.resource.data.source, 160)
+          && isStr(request.resource.data.currency, 10)
+          && isNonNegNum(request.resource.data.original_currency_amount)
+          && isStr(request.resource.data.created_at, 64)
+          && isStr(request.resource.data.updated_at, 64);
+      }
+
+      match /categories/{categoryId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.id is int
+          && isStr(request.resource.data.name, 120)
+          && request.resource.data.type in ['expense', 'income']
+          && isStr(request.resource.data.color, 20)
+          && isStr(request.resource.data.icon, 60)
+          && request.resource.data.is_custom is bool
+          && isOptInt(request.resource.data.parent_id)
+          && request.resource.data.sort_order is int
+          && isStr(request.resource.data.currency, 10)
+          && isStr(request.resource.data.created_at, 64)
+          && isStr(request.resource.data.updated_at, 64);
+      }
+
+      match /budgets/{budgetId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.id is int
+          && isStr(request.resource.data.name, 120)
+          && isNonNegNum(request.resource.data.amount)
+          && isStr(request.resource.data.period, 32)
+          && isNonNegNum(request.resource.data.spent_amount)
+          && isStr(request.resource.data.start_date, 32)
+          && isStr(request.resource.data.end_date, 32)
+          && isOptInt(request.resource.data.category_id)
+          && request.resource.data.is_active is bool
+          && isStr(request.resource.data.currency, 10)
+          && isStr(request.resource.data.created_at, 64)
+          && isStr(request.resource.data.updated_at, 64);
+      }
+
+      match /goals/{goalId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.id is int
+          && isStr(request.resource.data.name, 120)
+          && isNonNegNum(request.resource.data.target_amount)
+          && isNonNegNum(request.resource.data.current_amount)
+          && isStr(request.resource.data.target_date, 32)
+          && request.resource.data.is_active is bool
+          && isStr(request.resource.data.currency, 10)
+          && isStr(request.resource.data.created_at, 64)
+          && isStr(request.resource.data.updated_at, 64);
+      }
+
+      match /recurring_payments/{paymentId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.id is int
+          && isStr(request.resource.data.name, 120)
+          && isNonNegNum(request.resource.data.amount)
+          && isStr(request.resource.data.frequency, 32)
+          && isStr(request.resource.data.next_due_date, 32)
+          && isStr(request.resource.data.start_date, 32)
+          && isOptStr(request.resource.data.end_date, 32)
+          && request.resource.data.account_id is int
+          && isOptInt(request.resource.data.category_id)
+          && request.resource.data.is_active is bool
+          && isStr(request.resource.data.currency, 10)
+          && isStr(request.resource.data.created_at, 64)
+          && isStr(request.resource.data.updated_at, 64);
+      }
+    }
+
+    // Feedback & Suggestions portal — strictly write-only by authenticated users
+    match /feedback/{feedbackId} {
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly([
+          'uid', 'category', 'message', 'rating',
+          'appVersion', 'androidVersion', 'deviceModel',
+          'contactEmail', 'status', 'createdAt'
+        ])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.category in ['bug', 'feature', 'ui', 'other']
+        && request.resource.data.message is string
+        && request.resource.data.message.size() >= 5
+        && request.resource.data.message.size() <= 1000
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 0
+        && request.resource.data.rating <= 5
+        && request.resource.data.status == 'new'
+        && request.resource.data.appVersion is string
+        && request.resource.data.androidVersion is string
+        && request.resource.data.deviceModel is string
+        && request.resource.data.contactEmail is string
+        && request.resource.data.contactEmail.size() <= 120;
+      allow read, update, delete: if false;
+    }
+
+    // Default deny for all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

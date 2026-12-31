@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — مصروفي | Privacy Policy — Masroofi</title>
+  <style>
+    :root {
+      --navy: #101D35;
+      --navy-card: #172745;
+      --emerald: #16B98A;
+      --emerald-soft: rgba(22, 185, 138, 0.14);
+      --text-main: #F3F6FB;
+      --text-muted: #B8C4D9;
+      --border: rgba(255, 255, 255, 0.09);
+      --bg: #0C1526;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Cairo", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg) 0%, #0A111F 100%);
+      color: var(--text-main);
+      line-height: 1.75;
+      min-height: 100vh;
+      padding: 24px 16px 56px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, #122D3D 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid rgba(22, 185, 138, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--emerald);
+      color: #082018;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .meta {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .card {
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 22px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      color: var(--emerald);
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    p {
+      color: var(--text-main);
+      margin-bottom: 10px;
+      font-size: 0.97rem;
+    }
+
+    p:last-child, ul:last-child { margin-bottom: 0; }
+
+    ul {
+      padding-inline-start: 22px;
+      margin-top: 6px;
+      margin-bottom: 10px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    li strong {
+      color: var(--text-main);
+    }
+
+    .highlight-box {
+      background: var(--emerald-soft);
+      border-inline-start: 4px solid var(--emerald);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 10px;
+      font-size: 0.94rem;
+      color: var(--text-main);
+    }
+
+    a {
+      color: var(--emerald);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .hidden { display: none; }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 520px) {
+      h1 { font-size: 1.45rem; }
+      header, .card { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="top-bar">
+        <span class="badge" id="badgeText">تطبيق مصروفي • com.masroofy</span>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" id="btnAr" onclick="setLanguage('ar')">العربية</button>
+          <button type="button" class="lang-btn" id="btnEn" onclick="setLanguage('en')">English</button>
+        </div>
+      </div>
+
+      <h1 id="titleAr">سياسة الخصوصية</h1>
+      <h1 id="titleEn" class="hidden">Privacy Policy</h1>
+      <p class="meta" id="metaAr">آخر تحديث: 29 ديسمبر 2026 &nbsp;|&nbsp; المطوّر: بهاء الدين هاني حبيب</p>
+      <p class="meta hidden" id="metaEn">Last updated: December 29, 2026 &nbsp;|&nbsp; Developer: Bahaeldeen Hani Habib</p>
+    </header>
+
+    <!-- ARABIC SECTION -->
+    <main id="contentAr" dir="rtl" lang="ar">
+      <section class="card">
+        <h2>1. نظرة عامة</h2>
+        <p>توضّح سياسة الخصوصية هذه كيف يتعامل تطبيق <strong>مصروفي (Masroofi)</strong> مع بياناتك عند استخدامك للتطبيق على نظام Android. خصوصيتك وأمان بياناتك المالية أولوية أساسية لدينا: <strong>لا نبيع بياناتك، ولا نعرض إعلانات، ولا نستخدم أي أدوات تتبع إعلانية من جهات خارجية.</strong></p>
+      </section>
+
+      <section class="card">
+        <h2>2. البيانات التي تُحفظ محلياً على جهازك</h2>
+        <p>يُصمَّم مصروفي بمبدأ العمل دون إنترنت أولاً (Offline-First). تُحفظ البيانات التالية محلياً على جهازك فقط داخل قاعدة بيانات التطبيق:</p>
+        <ul>
+          <li><strong>الحسابات المالية والعمليات:</strong> أسماء الحسابات (نقد، بنوك، محافظ إلكترونية)، المصروفات، الإيرادات، التحويلات، التصنيفات، الميزانيات، الأهداف، والدفعات المتكررة.</li>
+          <li><strong>إعدادات التطبيق:</strong> اللغة المختارة، حالة إخفاء الأرصدة، وتفضيلات القفل بالبصمة أو رمز PIN.</li>
+          <li><strong>حماية رمز PIN:</strong> يُحفظ رمز PIN مُشفَّراً بخوارزمية <strong>PBKDF2-HMAC-SHA256</strong> مع ملح عشوائي (Random Salt)، ولا يُحفظ أبداً كنص مكشوف.</li>
+          <li><strong>حماية النسخ الاحتياطي والشاشة:</strong> النسخ الاحتياطي التلقائي للبيانات المحلية معطّل، كما يمنع التطبيق تصوير الأرصدة في شاشة التطبيقات الأخيرة عند تفعيل القفل أو عين إخفاء الرصيد.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. تسجيل الدخول بـ Google والمزامنة السحابية (اختيارية)</h2>
+        <p>إذا اخترت تسجيل الدخول باستخدام حساب Google لتفعيل النسخ الاحتياطي والمزامنة عبر <strong>Firebase Authentication</strong> و<strong>Cloud Firestore</strong>:</p>
+        <ul>
+          <li>نستلم فقط <strong>المعرّف الفريد للحساب (UID)</strong>، <strong>الاسم الظاهر</strong>، و<strong>البريد الإلكتروني</strong> (للقراءة فقط للعرض داخل الإعدادات).</li>
+          <li>تُحفظ بيانات حساباتك ومعاملاتك تحت مسار معزول خاص بحسابك فقط (<code>users/{uid}</code>)، مع قواعد أمان تمنع أي مستخدم آخر من الوصول إليها.</li>
+          <li>المزامنة اختيارية بالكامل، ولا نصل إلى جهات اتصالك أو صورك أو رسائلك الشخصية أو كلمة مرور Google الخاصة بك.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. صلاحية قراءة إشعارات البنوك والمحافظ (اختيارية ومحلية 100%)</h2>
+        <p>يوفر التطبيق ميزة اختيارية لاكتشاف إشعارات المعاملات المالية من <strong>بنك فلسطين (com.pcnc.bop)</strong> و<strong>بال باي - محفظتي (com.pcnc.wallet)</strong> لمساعدتك في تعبئة نموذج «إضافة عملية» بسرعة.</p>
+        <div class="highlight-box">
+          <strong>التزام صريح بالخصوصية:</strong>
+          <ul>
+            <li>تعمل هذه الميزة <strong>فقط بعد موافقتك الصريحة</strong> عبر نافذة الإفصاح داخل التطبيق ثم تفعيلك اليدوي للإذن من إعدادات النظام.</li>
+            <li>تتم قراءة الإشعار وتحليله <strong>محلياً 100% على جهازك فقط</strong>.</li>
+            <li><strong>لا يتم حفظ أو رفع أي نص إشعار خام</strong> إلى أي خادم أو إلى Firebase مطلقاً.</li>
+            <li>يتجاهل التطبيق تلقائياً رموز التحقق <strong>OTP</strong> وكلمات المرور والرسائل الترويجية، ولا يسجّل أي عملية دون تأكيدك اليدوي.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. التسجيل الصوتي السريع (اختياري)</h2>
+        <p>عند استخدام زر المايكروفون لإضافة عملية بالصوت، يعتمد التطبيق على خدمة التعرّف على الصوت المثبتة على جهاز Android. يتم تحليل النص الناتج محلياً لتعبئة الحقول فقط دون حفظ تلقائي، ولا يخزّن مصروفي أي تسجيلات صوتية.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. بوابة الملاحظات والاقتراحات (اختيارية)</h2>
+        <p>عند إرسال ملاحظة أو بلاغ عبر شاشة «إرسال ملاحظة»، يُحفظ في قاعدة البيانات الآمنة فقط:</p>
+        <ul>
+          <li>نص الملاحظة، التصنيف، والتقييم الاختياري.</li>
+          <li>معلومات تقنية عامة للمساعدة في حل المشاكل: رقم إصدار التطبيق، إصدار Android، ونوع الجهاز.</li>
+          <li><strong>لا يُرفَق أي رصيد أو معاملة أو اسم حساب</strong> مع الملاحظة. ولا يُرفَق بريدك الإلكتروني إلا إذا قمت بتفعيل خيار الإرفاق يدوياً.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7. حذف البيانات والتحكم بها</h2>
+        <p>لك التحكم الكامل في بياناتك في أي وقت:</p>
+        <ul>
+          <li>يمكنك مسح البيانات المحلية فوراً من <strong>الإعدادات ← إعادة تعيين البيانات المحلية</strong>.</li>
+          <li>يمكنك تعطيل قارئ الإشعارات أو تسجيل الخروج من Google في أي وقت من الإعدادات.</li>
+          <li>لطلب <strong>حذف حسابك وجميع بياناتك السحابية بالكامل</strong>، تواصل معنا عبر البريد أدناه وسنقوم بحذفها خلال مدة أقصاها 7 أيام عمل.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8. خصوصية الأطفال</h2>
+        <p>التطبيق غير موجّه للأطفال دون سن 13 عاماً، ولا نجمع عن قصد أي بيانات شخصية من الأطفال.</p>
+      </section>
+
+      <section class="card">
+        <h2>9. التحديثات على سياسة الخصوصية</h2>
+        <p>قد نقوم بتحديث هذه السياسة عند إضافة ميزات جديدة. سيتم تحديث تاريخ «آخر تحديث» في أعلى هذه الصفحة عند أي تعديل.</p>
+      </section>
+
+      <section class="card">
+        <h2>10. التواصل معنا</h2>
+        <p>لأي استفسار حول الخصوصية أو لطلب حذف بياناتك، يمكنك التواصل معنا مباشرة عبر البريد الإلكتروني:</p>
+        <p><a href="mailto:masroofii.app.ps@gmail.com">masroofii.app.ps@gmail.com</a></p>
+      </section>
+    </main>
+
+    <!-- ENGLISH SECTION -->
+    <main id="contentEn" class="hidden" dir="ltr" lang="en">
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>This Privacy Policy explains how <strong>Masroofi (مصروفي)</strong> handles your information on Android. Your financial privacy and security come first: <strong>we do not sell your data, display ads, or use third-party advertising trackers.</strong></p>
+      </section>
+
+      <section class="card">
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>Masroofi is built offline-first. The following data is stored locally inside the app's private database on your device:</p>
+        <ul>
+          <li><strong>Accounts &amp; Transactions:</strong> Account names (cash, banks, e-wallets), expenses, income, transfers, categories, budgets, savings goals, and recurring payments.</li>
+          <li><strong>App Preferences:</strong> Selected language, Hide Balances state, and biometric/PIN lock settings.</li>
+          <li><strong>PIN Security:</strong> Your PIN is hashed using <strong>PBKDF2-HMAC-SHA256</strong> with a random per-PIN salt. It is never stored in plain text.</li>
+          <li><strong>Backup &amp; Screen Protection:</strong> Local database/preference backups are excluded, and screen capture protection (<code>FLAG_SECURE</code>) protects balances in Recent Apps when Privacy Eye or app lock is active.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Optional Google Sign-In &amp; Cloud Sync</h2>
+        <p>If you choose to sign in with Google to enable cloud backup and sync via <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong>:</p>
+        <ul>
+          <li>We only receive your unique <strong>User ID (UID)</strong>, <strong>display name</strong>, and <strong>email address</strong> (shown read-only in Settings).</li>
+          <li>Your synced financial records are strictly isolated under your own account path (<code>users/{uid}</code>), protected by Firestore security rules so no other user can access them.</li>
+          <li>Cloud sync is completely optional. We never access your contacts, photos, personal messages, or Google password.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Optional Bank &amp; Wallet Notification Reader (100% Local)</h2>
+        <p>Masroofi offers an optional feature that detects transaction alerts from <strong>Bank of Palestine (com.pcnc.bop)</strong> and <strong>PalPay Mahfazati (com.pcnc.wallet)</strong> to help pre-fill the Quick Add form.</p>
+        <div class="highlight-box">
+          <strong>Strict Privacy Commitment:</strong>
+          <ul>
+            <li>This feature runs <strong>only after your explicit consent</strong> in our in-app Prominent Disclosure dialog and manual activation in Android Settings.</li>
+            <li>Notification parsing happens <strong>100% locally on your device</strong>.</li>
+            <li><strong>No raw notification text is ever stored or uploaded</strong> to any server or Firebase.</li>
+            <li><strong>OTP codes</strong>, passwords, verification messages, and promotional alerts are automatically ignored. Nothing is saved without your manual confirmation.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. Optional Voice Quick Add</h2>
+        <p>When you tap the microphone button, Masroofi uses Android's speech recognition service. The recognized text is parsed locally only to pre-fill form fields without auto-saving. Masroofi does not record or store audio files.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. Optional Feedback Portal</h2>
+        <p>When you submit a message through the in-app Feedback screen, we store only:</p>
+        <ul>
+          <li>Your message, selected category, and optional star rating.</li>
+          <li>Basic technical details for troubleshooting: app version, Android API version, and device model.</li>
+          <li><strong>No balances, transactions, or account names</strong> are ever attached. Your email address is included only if you explicitly check the opt-in checkbox.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7. Data Control &amp; Deletion</h2>
+        <p>You stay in full control of your data at all times:</p>
+        <ul>
+          <li>You can clear local data anytime via <strong>Settings &rarr; Reset Local Data</strong>.</li>
+          <li>You can disable Notification Access or sign out of Google anytime in Settings.</li>
+          <li>To request <strong>complete deletion of your account and all cloud-synced data</strong>, email us below and we will delete it within 7 business days.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8. Children's Privacy</h2>
+        <p>Masroofi is not intended for children under the age of 13, and we do not knowingly collect personal information from children.</p>
+      </section>
+
+      <section class="card">
+        <h2>9. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy as new features are added. Any updates will be reflected by changing the "Last updated" date at the top of this page.</p>
+      </section>
+
+      <section class="card">
+        <h2>10. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or wish to request data deletion, please contact us at:</p>
+        <p><a href="mailto:masroofii.app.ps@gmail.com">masroofii.app.ps@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p id="footerAr">&copy; 2026 مصروفي (Masroofi) — جميع الحقوق محفوظة.</p>
+      <p id="footerEn" class="hidden">&copy; 2026 Masroofi (مصروفي) — All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLanguage(lang) {
+      var isEn = lang === 'en';
+      document.documentElement.lang = isEn ? 'en' : 'ar';
+      document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+
+      document.getElementById('contentAr').classList.toggle('hidden', isEn);
+      document.getElementById('contentEn').classList.toggle('hidden', !isEn);
+      document.getElementById('titleAr').classList.toggle('hidden', isEn);
+      document.getElementById('titleEn').classList.toggle('hidden', !isEn);
+      document.getElementById('metaAr').classList.toggle('hidden', isEn);
+      document.getElementById('metaEn').classList.toggle('hidden', !isEn);
+      document.getElementById('footerAr').classList.toggle('hidden', isEn);
+      document.getElementById('footerEn').classList.toggle('hidden', !isEn);
+
+      document.getElementById('btnAr').classList.toggle('active', !isEn);
+      document.getElementById('btnEn').classList.toggle('active', isEn);
+      document.getElementById('badgeText').textContent = isEn
+        ? 'Masroofi App • com.masroofy'
+        : 'تطبيق مصروفي • com.masroofy';
+    }
+
+    (function initLanguage() {
+      var params = new URLSearchParams(window.location.search);
+      var langParam = (params.get('lang') || '').toLowerCase();
+      if (langParam === 'en' || langParam === 'ar') {
+        setLanguage(langParam);
+        return;
+      }
+      var browserLang = (navigator.language || 'ar').toLowerCase();
+      setLanguage(browserLang.startsWith('en') ? 'en' : 'ar');
+    })();
+  </script>
+</body>
+</html>

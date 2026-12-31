@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مصروفي</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="privacy_policy_asset_filename">سياسة الخصوصية — مصروفي _ Privacy Policy — Masroofi.html</string>
+    <string name="nav_transactions">العمليات</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_accounts">الحسابات</string>
+    <string name="nav_more">المزيد</string>
+
+    <!-- Common -->
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_open">فتح</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_yes">نعم</string>
+    <string name="action_no">لا</string>
+    <string name="action_all">الكل</string>
+    <string name="expense">مصروف</string>
+    <string name="income">دخل</string>
+    <string name="transfer">تحويل</string>
+    <string name="label_amount">المبلغ</string>
+    <string name="label_description">الوصف</string>
+    <string name="label_notes">ملاحظات</string>
+    <string name="label_optional_notes">ملاحظات اختيارية</string>
+    <string name="label_date_format">التاريخ (YYYY-MM-DD)</string>
+    <string name="error_positive_amount">أدخل مبلغاً موجباً صحيحاً أكبر من صفر</string>
+    <string name="error_non_negative_amount">أدخل رقماً صحيحاً صفراً أو موجباً</string>
+    <string name="error_date_format">استخدم الصيغة YYYY-MM-DD مثل 2026-12-28</string>
+    <string name="error_no_accounts">لا توجد حسابات متاحة</string>
+    <string name="error_no_categories">لا توجد تصنيفات متاحة</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="splash_tagline">تحكم ذكي في دخلك ومصروفاتك اليومية</string>
+    <string name="splash_start">ابدأ الاستخدام</string>
+    <string name="onboarding_title">مرحباً بك في مصروفي</string>
+    <string name="onboarding_subtitle">كل ما تحتاجه لإدارة أموالك بسهولة ووضوح</string>
+    <string name="onboarding_feat1_title">تسجيل فوري بضغطة واحدة</string>
+    <string name="onboarding_feat1_desc">أضف مصروفاتك ودخلك في ثوانٍ مع اختيار وسيلة الدفع والتصنيف</string>
+    <string name="onboarding_feat2_title">حسابات وميزانيات واضحة</string>
+    <string name="onboarding_feat2_desc">تابع كاش، بنكي، ومحفظتك الإلكترونية بعملات متعددة وبدقة</string>
+    <string name="onboarding_feat3_title">تحليلات ورؤى ذكية</string>
+    <string name="onboarding_feat3_desc">اعرف أين تذهب أموالك وخطط لأهدافك المالية بذكاء</string>
+
+    <!-- App Lock -->
+    <string name="lock_title">مصروفي مقفل</string>
+    <string name="lock_subtitle_pin">أدخل كود PIN أو استخدم البصمة للمتابعة</string>
+    <string name="lock_subtitle_bio">استخدم البصمة أو قفل الجهاز للمتابعة</string>
+    <string name="lock_pin_label">كود PIN</string>
+    <string name="lock_wrong_pin">كود PIN غير صحيح</string>
+    <string name="lock_unlock">فتح التطبيق</string>
+    <string name="lock_biometric_btn">الفتح بالبصمة / قفل الجهاز</string>
+    <string name="biometric_prompt_title">فتح مصروفي</string>
+    <string name="biometric_prompt_subtitle">تحقق من هويتك للوصول إلى بياناتك المالية</string>
+    <string name="biometric_cancelled">تم إلغاء التحقق بالبصمة</string>
+    <string name="biometric_failed">تعذر التحقق من الهوية، حاول مرة أخرى</string>
+    <string name="biometric_error_default">تعذر استخدام البصمة</string>
+    <string name="biometric_unavailable">المصادقة البيومترية غير متاحة حالياً</string>
+
+    <!-- Profile Setup -->
+    <string name="profile_title_confirm">تأكيد اسم العرض</string>
+    <string name="profile_title_setup">إعداد ملفك الشخصي</string>
+    <string name="profile_subtitle_confirm">يمكنك الإبقاء على اسم حساب Google أو تعديله كما تحب</string>
+    <string name="profile_subtitle_setup">سجّل الدخول بحساب Google للمتابعة — خطوة واحدة فقط</string>
+    <string name="profile_email_readonly">البريد الإلكتروني (للقراءة فقط)</string>
+    <string name="label_readonly">للقراءة فقط</string>
+    <string name="profile_display_name">الاسم المعروض</string>
+    <string name="profile_name_placeholder">مثال: محمد</string>
+    <string name="profile_default_currency">العملة الافتراضية</string>
+    <string name="profile_local_warning_title">بياناتك محلية فقط حالياً</string>
+    <string name="local_cloud_warning">تنبيه: لن تتم مزامنة بياناتك سحابياً بدون حساب Google. يُفضّل تسجيل الدخول بحساب Google لحفظ بياناتك واسترجاعها على أي جهاز.</string>
+    <string name="google_connecting">جارٍ الاتصال بـ Google...</string>
+    <string name="google_continue">المتابعة باستخدام Google</string>
+    <string name="google_signin_btn">تسجيل الدخول بـ Google</string>
+    <string name="google_link_btn">ربط بحساب Google</string>
+    <string name="profile_enter_continue">دخول / متابعة</string>
+    <string name="profile_save_start">حفظ والانطلاق</string>
+    <string name="google_restore_error">تعذر استرجاع البيانات عبر Google</string>
+
+    <!-- Account Picker -->
+    <string name="picker_headline">إيش الحسابات الموجودة عندك؟</string>
+    <string name="picker_subtitle">اختر حساباتك الحالية لنجهّزها لك فوراً — ويمكنك دائماً إضافة أو تعديل أي حساب لاحقاً.</string>
+    <string name="picker_sub_bank">حساب بنكي (جاري أو توفير)</string>
+    <string name="picker_sub_wallet">محفظة إلكترونية</string>
+    <string name="picker_sub_cash">نقود يدوية / يومية</string>
+    <string name="picker_subtype_label">نوع الحساب:</string>
+    <string name="picker_selected">محدد</string>
+    <string name="picker_saving">جارٍ إضافة الحسابات...</string>
+    <string name="picker_add_selected">إضافة الحسابات المختارة</string>
+    <string name="picker_add_selected_count">إضافة الحسابات المختارة (%1$d)</string>
+    <string name="picker_skip">تخطي الآن</string>
+
+    <!-- Dashboard & Wallet Stack -->
+    <string name="dashboard_greeting_name">أهلاً، %1$s 👋</string>
+    <string name="dashboard_greeting_default">أهلاً بك في مصروفي 👋</string>
+    <string name="dashboard_insights_cd">التحليلات الذكية</string>
+    <string name="dashboard_quick_add_cd">إضافة عملية سريعة</string>
+    <string name="dashboard_total_income">إجمالي الدخل</string>
+    <string name="dashboard_total_expenses">إجمالي المصروفات</string>
+    <string name="dashboard_budget_summary">ملخص الميزانيات</string>
+    <string name="dashboard_budget_manage">إدارة</string>
+    <string name="dashboard_recent_transactions">آخر العمليات</string>
+    <string name="dashboard_see_all">عرض الكل</string>
+    <string name="dashboard_total_balance">إجمالي الرصيد</string>
+    <string name="dashboard_accounts_count">%1$d حسابات</string>
+    <string name="dashboard_net_flow_prefix">صافي التدفق:</string>
+    <string name="dashboard_swipe_hint">اسحب للتبديل ↕</string>
+    <string name="dashboard_empty_title">لا توجد عمليات بعد</string>
+    <string name="dashboard_empty_desc">ابدأ بتسجيل أول مصروف أو دخل بضغطة واحدة لمتابعة رصيدك وميزانيتك</string>
+    <string name="dashboard_add_first">أضف أول عملية</string>
+    <string name="snackbar_tx_deleted">تم حذف العملية وتحديث الرصيد</string>
+    <string name="snackbar_tx_updated">تم تعديل العملية وتحديث الرصيد</string>
+    <string name="snackbar_tx_saved">تم حفظ %1$s (%2$s) وتحديث الرصيد ✓</string>
+    <string name="hide_balances_cd">إخفاء الرصيد</string>
+    <string name="show_balances_cd">إظهار الرصيد</string>
+
+    <!-- Quick Add Bottom Sheet -->
+    <string name="quick_add_income_title">إضافة دخل سريع</string>
+    <string name="quick_add_expense_title">إضافة مصروف سريع</string>
+    <string name="quick_add_income_hint">مصدر الدخل / ملاحظة</string>
+    <string name="quick_add_expense_hint">إيش صرفت؟ / ملاحظة</string>
+    <string name="quick_add_voice_btn">التسجيل السريع بالصوت</string>
+    <string name="quick_add_voice_prompt">قل مثلاً: صرفت 25 شيكل غداء كاش</string>
+    <string name="quick_add_voice_empty">لم يتم التقاط أي صوت. حاول مرة أخرى.</string>
+    <string name="quick_add_voice_no_amount">تم كتابة النص، لكن لم يتم العثور على مبلغ واضح. أدخل المبلغ يدوياً.</string>
+    <string name="quick_add_voice_filled">تم تعبئة الحقول من الصوت — راجع البيانات ثم اضغط حفظ ✓</string>
+    <string name="quick_add_voice_unavailable">ميزة التعرف على الصوت غير متوفرة على هذا الجهاز.</string>
+    <string name="quick_add_voice_mic_error">تعذر تشغيل الميكروفون حالياً. حاول مرة أخرى.</string>
+    <string name="quick_add_payment_method">طريقة الدفع / الحساب</string>
+    <string name="quick_add_category">التصنيف</string>
+    <string name="quick_add_save_btn">تم / حفظ</string>
+
+    <!-- Accounts & Add Account -->
+    <string name="accounts_title">الحسابات</string>
+    <string name="accounts_new">حساب جديد</string>
+    <string name="accounts_active">حسابات نشطة</string>
+    <string name="accounts_archived">حسابات مؤرشفة</string>
+    <string name="accounts_empty_title">لا توجد حسابات</string>
+    <string name="accounts_empty_desc">أضف حسابك الأول لبدء متابعة أموالك</string>
+    <string name="accounts_add_action">إضافة حساب</string>
+    <string name="accounts_archived_badge">مؤرشف</string>
+    <string name="accounts_opening_balance">الرصيد السابق</string>
+    <string name="accounts_opening_balance_desc">رصيدك الحقيقي الموجود مسبقاً في هذا الحساب — لا يُحسب كدخل أو راتب</string>
+    <string name="accounts_current_balance_label">الرصيد الحالي (%1$s)</string>
+    <string name="accounts_delete_title">تأكيد حذف الحساب</string>
+    <string name="accounts_delete_msg">هل أنت متأكد من حذف حساب «%1$s»؟ ستبقى العمليات المسجلة لكن لن يظهر الحساب في قائمتك.</string>
+    <string name="accounts_delete_cd">حذف الحساب</string>
+
+    <string name="add_account_title">إضافة حساب جديد</string>
+    <string name="add_account_quick_pick">اختر بسرعة (اختياري)</string>
+    <string name="add_account_name_label">اسم الحساب</string>
+    <string name="add_account_name_placeholder">مثال: جوال باي بلس</string>
+    <string name="add_account_type_label">نوع الحساب</string>
+    <string name="add_account_bank_subtype">نوع الحساب البنكي</string>
+    <string name="add_account_currency">العملة</string>
+    <string name="add_account_color">لون الحساب</string>
+    <string name="add_account_opening_optional">الرصيد السابق (اختياري)</string>
+    <string name="add_account_create_btn">إنشاء الحساب</string>
+    <string name="account_type_cash">نقدي</string>
+    <string name="account_type_bank">بنك</string>
+    <string name="account_type_digital">محفظة إلكترونية</string>
+    <string name="account_type_savings">توفير</string>
+    <string name="account_type_other">أخرى</string>
+    <string name="subtype_checking">جاري</string>
+    <string name="subtype_savings">توفير</string>
+    <string name="bank_bop">بنك فلسطين</string>
+    <string name="bank_aib">البنك الإسلامي العربي</string>
+    <string name="bank_pib">البنك الإسلامي الفلسطيني</string>
+    <string name="wallet_palpay">بال باي</string>
+    <string name="wallet_palpay_full">بال باي - محفظتي</string>
+    <string name="wallet_jawwalpay">جوال باي بلس</string>
+    <string name="color_emerald">زمردي</string>
+    <string name="color_jawwal_green">أخضر جوال</string>
+    <string name="color_maroon">خمري</string>
+    <string name="color_aib_purple">بنفسجي AIB</string>
+    <string name="color_pib_navy">كحلي PIB</string>
+    <string name="color_purple">بنفسجي</string>
+    <string name="color_blue">أزرق</string>
+    <string name="color_green">أخضر</string>
+    <string name="color_orange">برتقالي</string>
+    <string name="color_pink">وردي</string>
+
+    <!-- Transactions History & Edit Dialog -->
+    <string name="transactions_title">سجل العمليات المالية</string>
+    <string name="transactions_filter_all">الكل</string>
+    <string name="transactions_filter_expense">مصروفات</string>
+    <string name="transactions_filter_income">إيرادات</string>
+    <string name="transactions_filter_transfer">تحويل</string>
+    <string name="transactions_empty_title">لا توجد عمليات</string>
+    <string name="transactions_empty_desc">لا توجد عمليات مطابقة للفلتر الحالي. أضف عملية مالية جديدة للبدء.</string>
+    <string name="transactions_add_action">إضافة عملية</string>
+    <string name="transactions_add_new_btn">إضافة عملية مالية جديدة</string>
+    <string name="edit_tx_title">تعديل العملية (%1$s)</string>
+
+    <!-- Add Expense / Add Income / Transfer -->
+    <string name="add_expense_title">إضافة مصروف جديد</string>
+    <string name="add_expense_desc_placeholder">وصف العملية</string>
+    <string name="add_expense_choose_account">اختر وسيلة الدفع</string>
+    <string name="add_expense_choose_category">اختر التصنيف</string>
+    <string name="add_expense_recurring">عملية متكررة</string>
+    <string name="add_expense_save">حفظ المصروف</string>
+
+    <string name="add_income_title">إضافة دخل جديد</string>
+    <string name="add_income_source">مصدر الدخل</string>
+    <string name="add_income_source_placeholder">مثال: راتب</string>
+    <string name="add_income_choose_account">اختر الحساب</string>
+    <string name="add_income_save">حفظ الدخل</string>
+
+    <string name="transfer_title">تحويل أموال</string>
+    <string name="transfer_from">من الحساب</string>
+    <string name="transfer_to">إلى الحساب</string>
+    <string name="transfer_need_two">تحتاج إلى حسابين على الأقل لتحويل الأموال</string>
+    <string name="transfer_credit_preview">سيتم إيداع %1$s في حساب %2$s</string>
+    <string name="transfer_desc_optional">الوصف (اختياري)</string>
+    <string name="transfer_submit">إجراء التحويل</string>
+    <string name="transfer_default_desc">تحويل من %1$s إلى %2$s</string>
+
+    <!-- Budgets / Goals / Recurring / Categories -->
+    <string name="budgets_title">الميزانية</string>
+    <string name="budgets_add_cd">إضافة ميزانية</string>
+    <string name="budgets_new_title">إضافة ميزانية جديدة</string>
+    <string name="budgets_name_label">اسم الميزانية</string>
+    <string name="budgets_amount_label">المبلغ (%1$s)</string>
+    <string name="budgets_period_month">شهري</string>
+    <string name="budgets_period_week">أسبوعي</string>
+    <string name="budgets_category_optional">الفئة (اختياري — الكل إن تُرك فارغاً)</string>
+    <string name="budgets_save">حفظ الميزانية</string>
+    <string name="budgets_empty_title">لا توجد ميزانيات</string>
+    <string name="budgets_empty_desc">أنشئ ميزانية شهرية للتحكم في مصروفاتك</string>
+    <string name="budgets_category_prefix">الفئة: %1$s</string>
+    <string name="budgets_delete_cd">حذف الميزانية</string>
+    <string name="budgets_spent_prefix">المصروف: %1$s</string>
+    <string name="budgets_limit_prefix">الميزانية: %1$s</string>
+
+    <string name="goals_title">الأهداف المالية</string>
+    <string name="goals_add_cd">إضافة هدف</string>
+    <string name="goals_new_title">هدف جديد</string>
+    <string name="goals_name_label">اسم الهدف</string>
+    <string name="goals_save">حفظ الهدف</string>
+    <string name="goals_empty_title">لا توجد أهداف</string>
+    <string name="goals_empty_desc">أنشئ هدف ادخاري وتابع تقدمك نحوه</string>
+    <string name="goals_contribute_title">إضافة ادخار: %1$s</string>
+    <string name="goals_deposit_btn">+ إيداع</string>
+    <string name="goals_delete_cd">حذف الهدف</string>
+    <string name="goals_saved_prefix">المجموع: %1$s</string>
+    <string name="goals_target_prefix">الهدف: %1$s</string>
+    <string name="goals_due_prefix">الاستحقاق: %1$s</string>
+
+    <string name="recurring_title">المدفوعات المتكررة</string>
+    <string name="recurring_add_cd">إضافة التزام</string>
+    <string name="recurring_new_title">إضافة التزام جديد</string>
+    <string name="recurring_name_label">اسم الالتزام</string>
+    <string name="recurring_save">حفظ الالتزام</string>
+    <string name="recurring_empty_title">لا توجد مدفوعات متكررة</string>
+    <string name="recurring_empty_desc">أضف مدفوعات متكررة مثل الإيجار والاشتراكات هنا</string>
+    <string name="recurring_due_now">المدفوعات المستحقة الآن</string>
+    <string name="recurring_upcoming">التزامات قادمة</string>
+    <string name="recurring_freq_daily">يومي</string>
+    <string name="recurring_freq_weekly">أسبوعي</string>
+    <string name="recurring_freq_monthly">شهري</string>
+    <string name="recurring_freq_yearly">سنوي</string>
+    <string name="recurring_delete_cd">حذف الالتزام</string>
+    <string name="recurring_amount_prefix">المبلغ: %1$s</string>
+    <string name="recurring_next_due">القسط القادم: %1$s</string>
+
+    <string name="categories_title">التصنيفات</string>
+    <string name="categories_add_cd">إضافة تصنيف</string>
+    <string name="categories_empty_title">لا توجد تصنيفات</string>
+    <string name="categories_empty_desc">أضف تصنيفاً مخصصاً أو انتظر تحميل التصنيفات النظامية</string>
+    <string name="categories_custom_section">التصنيفات المخصصة</string>
+    <string name="categories_custom_empty">لا توجد تصنيفات مخصصة بعد</string>
+    <string name="categories_system_section">التصنيفات النظامية</string>
+    <string name="categories_system_empty">لا توجد تصنيفات نظامية</string>
+    <string name="categories_new_title">تصنيف مخصص جديد</string>
+    <string name="categories_name_label">اسم التصنيف</string>
+    <string name="categories_delete_cd">حذف التصنيف</string>
+
+    <!-- Reports & Smart Insights -->
+    <string name="reports_title">التقارير والتحليلات</string>
+    <string name="reports_export_pdf">تصدير PDF</string>
+    <string name="reports_period_week">هذا الأسبوع</string>
+    <string name="reports_period_month">هذا الشهر</string>
+    <string name="reports_period_3months">آخر 3 أشهر</string>
+    <string name="reports_period_all">الكل</string>
+    <string name="reports_net_savings">صافي التوفير • %1$s</string>
+    <string name="reports_savings_rate">نسبة التوفير</string>
+    <string name="reports_by_category">المصروفات حسب التصنيف</string>
+    <string name="reports_no_expenses_period">لا توجد مصروفات مسجلة في هذه الفترة.</string>
+    <string name="reports_income_vs_expense">مقارنة الدخل بالمصروفات</string>
+    <string name="reports_top_category_insight">أعلى تصنيف صرف: %1$s (%2$d%%)</string>
+    <string name="reports_savings_rate_insight">نسبة التوفير: %1$d%%</string>
+    <string name="reports_by_account">المصروفات حسب الحساب</string>
+    <string name="reports_empty_title">لا توجد بيانات للفترة (%1$s)</string>
+    <string name="reports_empty_desc">جرّب اختيار فترة زمنية أطول أو أضف مصروفات ودخلاً لظهور الرسوم البيانية.</string>
+    <string name="reports_pdf_saved_app">تم حفظ التقرير في ملفات التطبيق (المخزن العام غير متاح)</string>
+    <string name="reports_pdf_saved_downloads">تم حفظ التقرير في مجلد التنزيلات (Downloads)</string>
+    <string name="reports_pdf_open_error">تعذر فتح ملف PDF</string>
+    <string name="reports_pdf_create_error">تعذر إنشاء التقرير</string>
+    <string name="reports_category_fallback">تصنيف #%1$d</string>
+    <string name="reports_account_fallback">حساب #%1$d</string>
+    <string name="reports_default_user">مستخدم مصروفي</string>
+
+    <string name="insights_title">التحليلات الذكية</string>
+    <string name="insights_health_title">مؤشر الصحة المالية</string>
+    <string name="insights_out_of_100">من 100</string>
+    <string name="insights_status_waiting">بانتظار بياناتك</string>
+    <string name="insights_status_excellent">ممتاز</string>
+    <string name="insights_status_very_good">جيد جداً</string>
+    <string name="insights_status_balanced">متوازن</string>
+    <string name="insights_status_attention">يحتاج انتباه</string>
+    <string name="insights_health_desc_waiting">أضف معاملاتك الأولى وسنحسب مؤشر صحتك المالية تلقائياً هنا.</string>
+    <string name="insights_health_desc_excellent">أداؤك المالي متميز! استمر في الحفاظ على هذا الزخم.</string>
+    <string name="insights_health_desc_very_good">أداؤك جيد جداً، مع مجال بسيط للتحسن.</string>
+    <string name="insights_health_desc_balanced">ميزانيتك متوازنة — راقب المصروفات غير الضرورية.</string>
+    <string name="insights_health_desc_attention">انتبه: مصروفاتك مرتفعة مقارنة بدخلك. راجع ميزانيتك وقطّع النفقات الصغيرة.</string>
+    <string name="insights_section_title">رؤى وتوصيات مبنية على بياناتك</string>
+    <string name="insights_top_category">أعلى تصنيف صرف</string>
+    <string name="insights_top_category_sub">\u200E%1$d%%\u200E من مصروفاتك — %2$s</string>
+    <string name="insights_daily_avg">متوسط الصرف اليومي</string>
+    <string name="insights_projected_month">توقع نهاية الشهر: %1$s</string>
+    <string name="insights_top_day">أكثر يوم صرفت فيه</string>
+    <string name="insights_budget_alert">تنبيه الميزانية — %1$s</string>
+    <string name="insights_budget_of">%1$s من %2$s</string>
+    <string name="insights_budget_exceeded">\u200E%1$d%%\u200E — تجاوزت الحد!</string>
+    <string name="insights_budget_used">استهلكت \u200E%1$d%%\u200E من الميزانية</string>
+    <string name="insights_savings_rate">نسبة التوفير</string>
+    <string name="insights_tip_negative">تنبيه: مصروفاتك تتجاوز دخلك — راجع ميزانيتك وقطّع النفقات غير الضرورية.</string>
+    <string name="insights_tip_low">نصيحة: خصص 15–20%% على الأقل من دخلك للادخار لتأمين أهدافك.</string>
+    <string name="insights_tip_mid">جيد! ارفع نسبة التوفير تدريجياً نحو 30%% لتأمين أهدافك.</string>
+    <string name="insights_tip_high">ممتاز! أنت تدخر أكثر من 30%% من دخلك — حافظ على هذا النسق.</string>
+    <string name="insights_trend_title">منحنى الصرف</string>
+    <string name="insights_7_days">7 أيام</string>
+    <string name="insights_30_days">30 يوم</string>
+    <string name="insights_trend_empty">لا توجد مصروفات خلال هذه الفترة بعد.</string>
+    <string name="insights_highest_day">أعلى يوم: %1$s</string>
+    <string name="insights_category_breakdown">توزيع المصروفات</string>
+    <string name="insights_top_5">أعلى 5 فئات</string>
+    <string name="insights_category_empty">لا توجد مصروفات مصنفة بعد — أضف مصروفاً ليظهر توزيعه هنا.</string>
+    <string name="insights_goals_title">أهداف الادخار</string>
+    <string name="insights_goals_empty_title">لا توجد أهداف ادخار بعد</string>
+    <string name="insights_goals_empty_desc">أنشئ هدفك الأول وسنتابع تقدمك هنا بحلقات تفاعلية.</string>
+    <string name="insights_goal_remaining">المتبقي: %1$s</string>
+    <string name="insights_welcome_title">أهلاً بك! احصل على رؤى مالية ذكية</string>
+    <string name="insights_welcome_desc">أضف أول معاملة أو هدف ادخار، وسنبدأ فوراً بتحليل عاداتك المالية وتقديم توصيات مخصصة.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">المزيد والإعدادات</string>
+    <string name="settings_welcome_user">مرحباً، %1$s</string>
+    <string name="settings_welcome_default">مرحباً بك</string>
+    <string name="settings_edit_name">تعديل الاسم</string>
+    <string name="settings_cloud_title">حساب Google والمزامنة السحابية</string>
+    <string name="settings_cloud_save_title">احفظ بياناتك في السحابة</string>
+    <string name="settings_cloud_save_desc">اربط حساب Google لحفظ بياناتك واسترجاعها على أي جهاز</string>
+    <string name="settings_cloud_linked_fallback">حساب Google مرتبط</string>
+    <string name="settings_cloud_linked_success">تم ربط حسابك بنجاح ✓</string>
+    <string name="settings_cloud_signin_error">تعذر تسجيل الدخول</string>
+    <string name="settings_sync_syncing">جارٍ المزامنة الآن...</string>
+    <string name="settings_sync_last">آخر مزامنة: %1$s</string>
+    <string name="settings_sync_error">تعذرت المزامنة: %1$s</string>
+    <string name="settings_sync_never">لم تتم المزامنة بعد</string>
+    <string name="settings_sync_now">مزامنة الآن</string>
+    <string name="settings_sync_in_progress">جارٍ...</string>
+    <string name="settings_sync_success">تمت المزامنة بنجاح ✓</string>
+    <string name="settings_sync_failed">فشلت المزامنة</string>
+    <string name="settings_sign_out">تسجيل الخروج</string>
+    <string name="settings_local_note">بياناتك محفوظة محلياً على جهازك وتعمل بدون إنترنت في أي وقت.</string>
+    <string name="settings_language_title">اللغة / Language</string>
+    <string name="settings_language_ar">العربية</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_sections">الأقسام والميزات</string>
+    <string name="settings_add_expense">إضافة مصروف</string>
+    <string name="settings_add_income">إضافة دخل</string>
+    <string name="settings_transfer">تحويل بين الحسابات</string>
+    <string name="settings_budgets">الميزانيات</string>
+    <string name="settings_goals">أهداف الادخار</string>
+    <string name="settings_recurring">المدفوعات المتكررة</string>
+    <string name="settings_categories">التصنيفات</string>
+    <string name="settings_insights">التحليلات الذكية</string>
+    <string name="settings_feedback">إرسال ملاحظة أو اقتراح</string>
+    <string name="settings_home_currency">العملة الرئيسية</string>
+    <string name="settings_security">الأمان</string>
+    <string name="settings_biometric_title">تفعيل القفل البيومتري</string>
+    <string name="settings_biometric_desc">يطلب البصمة أو قفل الجهاز عند فتح التطبيق أو العودة من الخلفية</string>
+    <string name="settings_pin_update">تحديث كود PIN (محفوظ)</string>
+    <string name="settings_pin_set">تعيين كود PIN</string>
+    <string name="settings_pin_show">إظهار</string>
+    <string name="settings_pin_hide">إخفاء</string>
+    <string name="settings_pin_remove">إزالة PIN</string>
+    <string name="settings_pin_save">حفظ PIN</string>
+    <string name="settings_pin_removed_msg">تم إزالة كود PIN</string>
+    <string name="settings_pin_saved_msg">تم حفظ كود PIN مشفراً (PBKDF2-HMAC-SHA256)</string>
+    <string name="settings_local_data">البيانات المحلية</string>
+    <string name="settings_reset_local">إعادة تعيين البيانات المحلية</string>
+    <string name="settings_reset_title">تأكيد إعادة التعيين</string>
+    <string name="settings_reset_msg">سيتم حذف جميع الحسابات والعمليات والميزانيات والأهداف المخزنة محلياً نهائياً. هل أنت متأكد؟</string>
+    <string name="settings_reset_confirm">حذف الكل</string>
+    <string name="settings_privacy_title">الخصوصية وإخفاء الأرصدة</string>
+    <string name="settings_privacy_toggle_title">إخفاء الرصيد (•••••)</string>
+    <string name="settings_privacy_toggle_desc">عند التفعيل، تُخفى جميع الأرصدة والمبالغ الحساسة في التطبيق والويدجت خلف •••••</string>
+    <string name="settings_bank_detect_title">قراءة إشعارات بنك فلسطين وبال باي</string>
+    <string name="settings_bank_detect_item_title">اكتشاف عمليات بنك فلسطين وبال باي</string>
+    <string name="settings_bank_detect_item_desc">ميزة اختيارية محلية بالكامل: لا تُرسل أي إشعارات إلى \u200EFirebase\u200E ولا تُسجّل في \u200ELogs\u200E، وتُتجاهل رسائل \u200EOTP\u200E والتحقق تلقائياً.</string>
+    <string name="settings_bank_status_granted">✓ مفعّل وصلاحية قراءة الإشعارات ممنوحة (يعمل محلياً)</string>
+    <string name="settings_bank_status_missing">⚠ الصلاحية غير ممنوحة بعد — افتح إعدادات الإشعارات لتفعيل «مصروفي»</string>
+    <string name="settings_bank_status_disabled">غير مفعّل (لا تتم قراءة أي إشعارات)</string>
+    <string name="settings_bank_open_access">فتح إعدادات صلاحية الإشعارات</string>
+    <string name="settings_post_notif_warning">⚠ إذن عرض الإشعارات مرفوض — فعّله ليظهر لك إشعار «إضافة لمصروفي» عند رصد أي عملية.</string>
+    <string name="settings_post_notif_btn">تفعيل إذن عرض الإشعارات</string>
+    <string name="settings_edit_name_title">تعديل الاسم المعروض</string>
+    <string name="settings_name_label">الاسم</string>
+    <string name="settings_email_readonly_prefix">البريد الإلكتروني (للقراءة فقط): %1$s</string>
+    <string name="settings_name_updated">تم تحديث الاسم إلى «%1$s» ✓</string>
+
+    <!-- Feedback -->
+    <string name="feedback_title">إرسال ملاحظة أو اقتراح</string>
+    <string name="feedback_subtitle">شكراً لمساعدتنا في تحسين «مصروفي»! شاركنا أي مشكلة واجهتها أو فكرة جديدة تحب نضيفها.</string>
+    <string name="feedback_signin_prompt">يرجى تسجيل الدخول بحساب Google من الإعدادات أولاً حتى تتمكن من إرسال الملاحظة.</string>
+    <string name="feedback_category_label">نوع الملاحظة</string>
+    <string name="feedback_cat_bug">مشكلة تقنية</string>
+    <string name="feedback_cat_feature">اقتراح ميزة</string>
+    <string name="feedback_cat_ui">التصميم والتجربة</string>
+    <string name="feedback_cat_other">أخرى</string>
+    <string name="feedback_rating_label">تقييمك للتطبيق — اختياري</string>
+    <string name="feedback_message_label">اكتب ملاحظتك أو اقتراحك هنا</string>
+    <string name="feedback_message_placeholder">مثال: أتمنى إضافة تذكير يومي لتسجيل المصروفات...</string>
+    <string name="feedback_min_chars">الحد الأدنى %1$d أحرف</string>
+    <string name="feedback_include_email">إرفاق بريدي الإلكتروني إذا رغبت بالرد عليّ</string>
+    <string name="feedback_privacy_note">لن يتم إرفاق أي بيانات مالية أو معاملات</string>
+    <string name="feedback_sending">جارٍ الإرسال...</string>
+    <string name="feedback_submit">إرسال الملاحظة</string>
+    <string name="feedback_success_title">شكراً لك! تم استلام ملاحظتك بنجاح ✓</string>
+    <string name="feedback_success_subtitle">رأيك يساعدنا في تطوير «مصروفي» للأفضل باستمرار.</string>
+    <string name="feedback_error_default">تعذر إرسال الملاحظة، حاول مرة أخرى.</string>
+    <string name="nav_privacy_policy">سياسة الخصوصية</string>
+
+    <!-- Widget & Bank Notification -->
+    <string name="widget_label">إجمالي الرصيد • مصروفي</string>
+    <string name="widget_quick_add">+ مصروف</string>
+    <string name="widget_empty">لا توجد عمليات بعد</string>
+    <string name="widget_net_flow_masked">صافي التدفق: •••••</string>
+    <string name="notif_channel_name">اكتشاف عمليات البنك والمحفظة</string>
+    <string name="notif_channel_desc">إشعارات محلية للتأكيد قبل إضافة عمليات بنك فلسطين وبال باي</string>
+    <string name="notif_title_format">عملية %1$s من %2$s</string>
+    <string name="notif_body_format">تم رصد %1$s — اضغط لمراجعتها وإضافتها لمصروفي</string>
+    <string name="notif_action_add">إضافة لمصروفي</string>
+
+    <!-- Account Brand Labels -->
+    <string name="account_type_bank_account">حساب بنكي</string>
+    <string name="account_type_generic">حساب</string>
+
+    <!-- Notification Disclosure -->
+    <string name="settings_notif_disclosure_title">إفصاح صلاحية قراءة الإشعارات</string>
+    <string name="settings_notif_disclosure_body">يطلب تطبيق «مصروفي» إذن الوصول إلى الإشعارات فقط لاكتشاف تنبيهات المعاملات الصادرة من بنك فلسطين (BoP) وبال باي (PalPay) وتعبئة المصروف لك بشكل اختياري.</string>
+    <string name="settings_notif_disclosure_privacy">• المعالجة محلية 100% على جهازك فقط — لا يتم تخزين أو تسجيل أو رفع أي إشعارات خام أو رموز تحقق (OTP) إلى الإنترنت أو السحابة.</string>
+    <string name="settings_notif_disclosure_confirm">موافقة ومتابعة</string>
+    <string name="settings_notif_disclosure_cancel">إلغاء</string>
+
+    <!-- Error Fallbacks -->
+    <string name="err_tx_save">فشل حفظ العملية</string>
+    <string name="err_tx_delete">فشل حذف العملية</string>
+    <string name="err_tx_edit">فشل تعديل العملية</string>
+    <string name="err_acc_add">فشل إضافة الحساب</string>
+    <string name="err_acc_update">فشل تحديث الحساب</string>
+    <string name="err_acc_delete">فشل حذف الحساب</string>
+    <string name="err_acc_opening_balance">فشل تحديث الرصيد السابق</string>
+    <string name="err_cat_add">فشل إضافة التصنيف</string>
+    <string name="err_cat_update">فشل تحديث التصنيف</string>
+    <string name="err_cat_delete">فشل حذف التصنيف</string>
+    <string name="err_budget_add">فشل إضافة الميزانية</string>
+    <string name="err_budget_update">فشل تحديث الميزانية</string>
+    <string name="err_budget_delete">فشل حذف الميزانية</string>
+    <string name="err_goal_add">فشل إضافة الهدف</string>
+    <string name="err_goal_update">فشل تحديث الهدف</string>
+    <string name="err_goal_delete">فشل حذف الهدف</string>
+    <string name="err_commitment_add">فشل إضافة الالتزام</string>
+    <string name="err_commitment_delete">فشل حذف الالتزام</string>
+    <string name="err_selected_accounts_save">فشل حفظ الحسابات المختارة</string>
+    <string name="err_exchange_rate_save">فشل حفظ سعر الصرف</string>
+    <string name="err_reset_data">فشل إعادة تعيين البيانات</string>
+    <string name="sync_error_upload">فشل رفع البيانات إلى السحابة. تحقق من الاتصال وحاول لاحقاً.</string>
+    <string name="sync_error_download">فشل تحميل البيانات من السحابة. تحقق من الاتصال وحاول لاحقاً.</string>
+</resources>

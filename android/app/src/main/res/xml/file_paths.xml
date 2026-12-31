@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <paths>
+        <files-path
+            name="receipts"
+            path="receipts/" />
+        <cache-path
+            name="cache_temp"
+            path="temp/" />
+        <cache-path
+            name="reports"
+            path="reports/" />
+    </paths>
+</resources>
