@@ -1,4 +1,7 @@
 # Masroofy - Personal Finance Manager Application
+## Download / تحميل التطبيق
+
+[⬇️ Download Masroofi APK (Android)](https://github.com/bahaaeddin-habib/Masroofi-Android/releases/latest/download/Masroofi.apk)
 
 ## Overview
 
