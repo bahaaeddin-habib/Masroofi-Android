@@ -2,7 +2,6 @@
 ## Download / تحميل التطبيق
 
 [⬇️ Download Masroofi APK (Android)](https://github.com/bahaaeddin-habib/Masroofi-Android/releases/latest/download/Masroofi.apk)
-
 ## Overview
 
 Masroofy (مصروفي) is a premium personal finance management Android application designed for Palestinian users. It provides a comprehensive solution for tracking expenses, income, budgets, and savings with a focus on user experience and local financial needs.
